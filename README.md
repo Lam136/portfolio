@@ -2,7 +2,10 @@
 1.  How did life expectancy change over the years in the US compared to other countries?
 2.  What does the trend between the life expectancies tell us?
 3.  How does health expenditure per capita correlate to life expectancies?
+
 --------
+Intractable Data: (https://colab.research.google.com/drive/1s45ztJQUDquRYgJbVU7sU3fRPfRGfs0y)
+
 The graph here holds the average life expectancy for each country according to the year. The grey line represents the general trend across the countries. I picked the countries based on my friend's nationalities or ethnicities.
 <img alt="newplot (1)" src="https://github.com/user-attachments/assets/de7e52cf-597e-431c-ba3c-ba703e87aa00" />
 
