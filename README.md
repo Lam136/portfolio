@@ -4,22 +4,8 @@
 3.  How does health expenditure per capita correlate to life expectancies?
 
 --------
-Intractable Data: (https://colab.research.google.com/drive/1s45ztJQUDquRYgJbVU7sU3fRPfRGfs0y)
-
 The graph here holds the average life expectancy for each country according to the year. The grey line represents the general trend across the countries. I picked the countries based on my friend's nationalities or ethnicities.
-<img alt="newplot (1)" src="https://github.com/user-attachments/assets/de7e52cf-597e-431c-ba3c-ba703e87aa00" />
 
-<img alt="newplot (2)" src="https://github.com/user-attachments/assets/c5b357c2-7a10-4dc4-a794-03657220c8a5" />
-
-<img alt="newplot (3)" src="https://github.com/user-attachments/assets/941611aa-5276-4462-bc5b-e76d952f3459" />
-
-<img alt="newplot (4)" src="https://github.com/user-attachments/assets/30e6746a-6802-4b4c-8a7b-e99342f8498a" />
-
-<img alt="newplot (5)" src="https://github.com/user-attachments/assets/ff7fbc77-b123-4be5-9e8e-402c4954cfa6" />
-
-<img alt="newplot (6)" src="https://github.com/user-attachments/assets/48c1d5b9-6dd3-450b-922a-13695291a78c" />
-
-<img alt="newplot (7)" src="https://github.com/user-attachments/assets/8fb2dc38-06f6-4fb3-a18b-ffcaf4581eb0" />
 
 China has a significant drop in the 60s due to a famine.
 Vietnam drops around the 50s to 70s due to the Vietnam war. 
