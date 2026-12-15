@@ -6,7 +6,6 @@
 --------
 The graph here holds the average life expectancy for each country according to the year. The grey line represents the general trend across the countries. I picked the countries based on my friend's nationalities or ethnicities.
 
-
 China has a significant drop in the 60s due to a famine.
 Vietnam drops around the 50s to 70s due to the Vietnam war. 
 Korea's life expectancy starts below all other countries due to the Korean War.
